@@ -15,3 +15,6 @@ class TestAdd(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+    def test_ten_plus_five(self):
+        self.assertEqual(add(10, 5), 15)
+        
