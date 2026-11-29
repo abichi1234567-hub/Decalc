@@ -18,3 +18,6 @@ if __name__ == "__main__":
     def test_ten_plus_five(self):
         self.assertEqual(add(10, 5), 15)
         
+    def test_ten_plus_five(self):
+        self.assertEqual(add(10, 5), 15)
+        
